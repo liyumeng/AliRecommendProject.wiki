@@ -1,9 +1,3 @@
-#特征提取程序FeatureController源码运行方法
-
-标签（空格分隔）： 程序部署
-
----
-
 FeatureController工程使用Visual Studio 2015编写，所以首先要保证电脑上已经安装了该软件。由于数据库使用的是mysql，因此要确保有可用的mysql服务器，在自己电脑上搭建或者在其他服务器上搭建都可以。
 此外需要安装如下两个mysql的辅助包：
 
